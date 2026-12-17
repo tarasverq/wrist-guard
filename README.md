@@ -6,6 +6,10 @@ when the watch switches it off by itself.
 Made for everyone who is fed up with raising their wrist to a black screen
 because the watch quietly turned the gesture off again.
 
+<p align="center">
+  <img src="docs/screenshot.png" alt="Wrist Guard on/off switch on a Galaxy Watch" width="240">
+</p>
+
 On some Galaxy Watch firmware the gesture stays off after power saving mode
 ends, after taking the watch off the charger, or at random. Wrist Guard watches
 the setting and restores it.
